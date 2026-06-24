@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beynimin Haritasi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/three@0.149.0/build/three.min.js"></script>
+    <script src="https://unpkg.com/force-graph"></script>
+    <link href="style/style.css" rel="stylesheet">
+</head>
+<body>
+    <canvas id="neural-bg" aria-hidden="true"></canvas>
+    <div class="brain-texture" aria-hidden="true"></div>
+    <div class="scene-vignette" aria-hidden="true"></div>
+    <div id="thought-field" aria-hidden="true"></div>
+
+    <header class="main-header">
+        <h1>BEYNIMIN ICINDE</h1>
+        <p>Kod, hobiler, filmler ve gezmek istedigim yerler ayni zihin aginda birbirine baglaniyor.</p>
+    </header>
+
+    <div id="graph-container"></div>
+
+    <div id="detail-panel" class="panel">
+        <button id="close-btn" class="close-button" aria-label="Paneli kapat">&times;</button>
+        <div class="panel-content">
+            <div class="panel-top">
+                <div id="panel-avatar-wrap" class="panel-avatar-wrap">
+                    <img id="panel-avatar" src="" alt="" />
+                </div>
+                <div class="panel-meta">
+                    <span id="node-group" class="badge">KATEGORI</span>
+                    <h2 id="node-name">Dugum Adi</h2>
+                </div>
+            </div>
+            <div class="desc-container">
+                <img id="panel-showcase" class="panel-showcase" src="" alt="" />
+                <p id="node-desc">Detaylari gormek icin haritadaki bir zihin baloncuguna tiklayin.</p>
+            </div>
+            <div class="panel-footer">Baska bir baloncuga dokun, zihin akisi degissin.</div>
+        </div>
+    </div>
+
+
+
+    <script src="script/app.js"></script>
+</body>
+</html>
